@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>אפליקליק | אפליקציות מעוצבות לעסקים קטנים</title>
+  <meta
+    name="description"
+    content="קטלוג ותצוגת דמו של אפליקציות מותאמות אישית לעסקים: מספרות, ברברשופ, מכוני יופי, סטודיו כושר, בתי קפה וקליניקות."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="אפליקליק - דף הבית">
+        <span class="brand-mark" aria-hidden="true">א</span>
+        <span class="brand-text">אפליקליק</span>
+      </a>
+
+      <nav class="nav-links" aria-label="ניווט ראשי">
+        <a href="#apps">תצוגת אפליקציות</a>
+        <a href="#how-it-works">איך זה עובד</a>
+        <a href="#features">יתרונות</a>
+        <a href="#faq">שאלות נפוצות</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">דברו איתנו</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="פתח תפריט"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#apps">תצוגת אפליקציות</a>
+      <a href="#how-it-works">איך זה עובד</a>
+      <a href="#features">יתרונות</a>
+      <a href="#faq">שאלות נפוצות</a>
+      <a href="#contact" class="btn btn-primary">דברו איתנו</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-badge">
+            <span class="dot"></span>
+            מותאם למספרות, מכוני יופי, סטודיו כושר ובתי קפה
+          </div>
+          <h1>
+            העסק שלך ראוי לאפליקציה
+            <span class="gradient-text">שלקוחות אוהבים לפתוח</span>
+          </h1>
+          <p class="hero-subtitle">
+            תצוגה חיה של אפליקציות מוכנות ומעוצבות לעסקים מקומיים — קביעת תורים, הזמנות, מועדון לקוחות ותזכורות אוטומטיות, במיתוג האישי שלך ובעברית מלאה.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#apps" class="btn btn-primary btn-lg">צפו בקטלוג האפליקציות</a>
+            <a href="#contact" class="btn btn-secondary btn-lg">קבלו דמו לעסק שלכם</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>3 קליקים</strong>
+              <span>לקביעת תור מהירה</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong>24/7</strong>
+              <span>זמינות ללקוחות גם בלילה</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong>100% RTL</strong>
+              <span>עיצוב עברי מותאם לנייד</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Hero Phone Preview -->
+        <div class="hero-showcase">
+          <div class="preview-switcher" role="tablist" aria-label="החלפת תצוגה מקדימה">
+            <button
+              class="switch-btn active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-hero-demo="barber"
+            >
+              ✂️ מספרה
+            </button>
+            <button
+              class="switch-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-hero-demo="beauty"
+            >
+              ✨ יופי
+            </button>
+            <button
+              class="switch-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-hero-demo="fitness"
+            >
+              💪 כושר
+            </button>
+          </div>
+
+          <div class="phone-stage">
+            <div class="floating-chip chip-top" id="heroChipTop">
+              <span class="chip-icon">🔔</span>
+              <div>
+                <strong id="heroChipTopTitle">תור חדש נקבע</strong>
+                <span id="heroChipTopSub">עומר לוי · מחר 16:30</span>
+              </div>
+            </div>
+
+            <div class="phone-frame" aria-live="polite">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen" id="heroPhoneScreen">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+
+            <div class="floating-chip chip-bottom" id="heroChipBottom">
+              <span class="chip-icon">⭐</span>
+              <div>
+                <strong id="heroChipBottomTitle">דירוג 4.9</strong>
+                <span id="heroChipBottomSub">מבוסס על 240+ לקוחות</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Business Types Marquee / Strip -->
+    <section class="industries-strip" aria-label="תחומים נתמכים">
+      <div class="container strip-inner">
+        <span class="strip-label">מתאים לכל עסק שלקוחות קובעים אליו או מזמינים ממנו:</span>
+        <div class="strip-tags">
+          <span>מספרות וברברשופ</span>
+          <span>מכוני יופי וציפורניים</span>
+          <span>קוסמטיקה ולייזר</span>
+          <span>סטודיו כושר ויוגה</span>
+          <span>בתי קפה ומאפיות</span>
+          <span>קליניקות וטיפולים</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apps Showcase Grid -->
+    <section class="section apps-section" id="apps">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">תצוגת אפליקציות</span>
+          <h2>בחרו תחום ותראו איך האפליקציה נראית בפועל</h2>
+          <p>
+            כל דוגמה ניתנת להתאמה מלאה — לוגו, צבעים, מחירון, צוות ושעות פעילות. לחצו על כל כרטיס כדי לפתוח תצוגת דמו מורחבת.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="סינון לפי סוג עסק">
+          <button class="filter-btn active" type="button" data-filter="all">הכל (6)</button>
+          <button class="filter-btn" type="button" data-filter="barber">מספרות</button>
+          <button class="filter-btn" type="button" data-filter="beauty">יופי ואסתטיקה</button>
+          <button class="filter-btn" type="button" data-filter="fitness">כושר ובריאות</button>
+          <button class="filter-btn" type="button" data-filter="food">אוכל ובתי קפה</button>
+          <button class="filter-btn" type="button" data-filter="services">שירותים</button>
+        </div>
+
+        <div class="apps-grid" id="appsGrid">
+          <!-- Cards rendered dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section section-alt" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">תהליך פשוט</span>
+          <h2>מהרעיון לאפליקציה פעילה אצל הלקוחות</h2>
+          <p>לא צריך להבין בקוד או להסתבך עם מערכות כבדות. אנחנו מלווים אותך מהבחירה ועד העלייה לאוויר.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-number">01</div>
+            <h3>בוחרים סגנון ודגם בסיס</h3>
+            <p>
+              עוברים על הדוגמאות בתצוגה ובוחרים את המבנה שהכי מתאים לעסק — תורים, מנויים, תפריט או קטלוג שירותים.
+            </p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">02</div>
+            <h3>מיתוג והתאמה מלאה</h3>
+            <p>
+              מוסיפים את הלוגו שלך, צבעי המותג, תמונות אמיתיות, אנשי צוות, מחירון וקישור ישיר ל-WhatsApp ולאינסטגרם.
+            </p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">03</div>
+            <h3>משתפים עם הלקוחות</h3>
+            <p>
+              מקבלים קישור נקי לשים בביו של אינסטגרם, ב-Google ובהודעות — והלקוחות מתחילים להזמין תורים מיד.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">למה עסקים עוברים לזה</span>
+          <h2>כל מה שעסק קטן צריך כדי להיראות גדול</h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">📅</div>
+            <h3>יומן תורים חכם 24/7</h3>
+            <p>הלקוחות רואים שעות פנויות בזמן אמת וקובעים לבד — בלי הודעות הלוך-חזור באמצע העבודה.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">💬</div>
+            <h3>תזכורות וצמצום הברזות</h3>
+            <p>אישור מיידי ותזכורת לפני התור כדי לשמור על יומן מלא והכנסה יציבה לאורך השבוע.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🎨</div>
+            <h3>מותאם לשפה העיצובית שלך</h3>
+            <p>כל אפליקציה מרגישה כמו המותג שלך — צבעים, גופנים, תמונות וטקסטים בהתאמה אישית.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">⚡</div>
+            <h3>מהירה וקלה לכל טלפון</h3>
+            <p>עובדת חלק באייפון ובאנדרואיד עם טעינה מיידית וחוויית שימוש נקייה ואינטואיטיבית.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🎁</div>
+            <h3>מועדון לקוחות וכרטיסיות</h3>
+            <p>הגדלת חזרה של לקוחות קבועים עם צבירת נקודות, כרטיסיות קפה, הטבות ומנויים חודשיים.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🔗</div>
+            <h3>ניהול קוד וגרסאות ב-GitHub</h3>
+            <p>הפרויקט בנוי בצורה נקייה ומסודרת, מוכן לחיבור ל-GitHub ולפריסה אוטומטית ומהירה.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-kicker">שאלות נפוצות</span>
+          <h2>עונים על מה שחשוב לדעת לפני שמתחילים</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>האם אפשר להתאים את האפליקציה לסוג עסק שלא מופיע בדוגמאות?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                כן, לגמרי. הדוגמאות בעמוד הן רק הצצה לכיוונים נפוצים (מספרות, יופי, כושר, בתי קפה וקליניקות). אפשר לבנות תצוגה ומסכים מותאמים לכל תחום.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>האם הלקוחות חייבים להוריד אפליקציה מחנות האפליקציות?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                לא חובה. אפשר להשיק כאפליקציית ווב מתקדמת (PWA) שנפתחת מקישור ישיר ונשמרת על מסך הבית בטלפון כמו אפליקציה רגילה, ובהמשך גם להתחבר לחנויות.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>איך האתר מחובר ל-GitHub?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                כל קוד הדף מנוהל במאגר Git מסודר וכולל תהליך GitHub Actions מוכן לפריסה אוטומטית ב-GitHub Pages. בכל פעם שמעדכנים דוגמה או טקסט ודוחפים שינוי, האתר מתעדכן אוטומטית.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>אפשר להחליף תמונות, מחירים ושמות בעצמי?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                כן! כל הנתונים של הדוגמאות מרוכזים במקום אחד מסודר בקובץ <code>app.js</code>, כך שקל מאוד להוסיף אפליקציות חדשות, לשנות טקסטים ולעדכן פרטי קשר.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-kicker">בואו נדבר</span>
+          <h2>רוצים לראות דמו מותאם לעסק שלכם?</h2>
+          <p>
+            השאירו פרטים עם סוג העסק, ונחזור אליכם עם כיוון עיצובי, הצעה ברורה ותצוגה ראשונית מותאמת.
+          </p>
+
+          <ul class="contact-perks">
+            <li><span>✓</span> ייעוץ ראשוני קצר וללא התחייבות</li>
+            <li><span>✓</span> התאמה מלאה לשם ולמיתוג של העסק</li>
+            <li><span>✓</span> קוד פתוח ונקי עם חיבור ל-GitHub</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="fullName">שם מלא</label>
+            <input
+              type="text"
+              id="fullName"
+              name="fullName"
+              placeholder="לדוגמה: דניאל כהן"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">טלפון / WhatsApp</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="050-0000000"
+              dir="ltr"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="businessType">סוג העסק / הדוגמה שמעניינת אותך</label>
+            <select id="businessType" name="businessType">
+              <option value="מספרה / ברברשופ (תור-פלו)">מספרה / ברברשופ (תור-פלו)</option>
+              <option value="יופי ואסתטיקה (ביוטי-בוק)">יופי ואסתטיקה (ביוטי-בוק)</option>
+              <option value="כושר ואימונים (פיט-פולס)">כושר ואימונים (פיט-פולס)</option>
+              <option value="בית קפה / מסעדה (ביס-אורדר)">בית קפה / מסעדה (ביס-אורדר)</option>
+              <option value="קליניקה ומטפלים (קליניק-לייט)">קליניקה ומטפלים (קליניק-לייט)</option>
+              <option value="שירותים ובעלי מקצוע (סרוויס-מייט)">שירותים ובעלי מקצוע (סרוויס-מייט)</option>
+              <option value="סוג עסק אחר">סוג עסק אחר</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">ספרו לנו בכמה מילים מה חשוב לכם באפליקציה</label>
+            <textarea
+              id="notes"
+              name="notes"
+              rows="3"
+              placeholder="לדוגמה: קביעת תורים ל-3 ספרים, תזכורת בוואטסאפ ומחירון"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block">שליחת פנייה</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">א</span>
+          <span class="brand-text">אפליקליק</span>
+        </a>
+        <p>דף נחיתה ותצוגת אפליקציות מעוצבות לעסקים מקומיים.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#apps">תצוגת אפליקציות</a>
+        <a href="#how-it-works">איך זה עובד</a>
+        <a href="#features">יתרונות</a>
+        <a href="#contact">יצירת קשר</a>
+      </div>
+
+      <div class="footer-meta">
+        <span>© <span id="currentYear"></span> אפליקליק · מוכן לחיבור ל-GitHub</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive App Demo Modal -->
+  <div class="modal-backdrop" id="demoModal" hidden aria-hidden="true">
+    <div
+      class="modal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <button class="modal-close" id="modalClose" type="button" aria-label="סגור חלון">✕</button>
+      <div class="modal-body" id="modalBody">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
